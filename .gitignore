@@ -1,0 +1,11 @@
+bin/
+dist/
+build/
+*.dll
+*.pdb
+*.cache
+*.log
+**/*.cache
+.cache
+obj/
+.claude/settings.local.json
